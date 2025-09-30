@@ -1,0 +1,45 @@
+{
+  "term": "Spring",
+  "year": "2024",
+  "level": [
+    "Undergraduate",
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Computer Science",
+      "Computer Design and Engineering"
+    ],
+    [
+      "Engineering",
+      "Computer Science",
+      "Software Design and Engineering"
+    ]
+  ],
+  "legacy_uid": "",
+  "instructors": {
+    "content": [
+      "64913dcb-4d01-3a6b-97e0-473d06fe525c"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "47e2bb66-b4ac-4be9-9ac3-c10e34c974de",
+    "website": "computer-systems-security"
+  },
+  "course_title": "Computer Systems Security",
+  "hide_download": true,
+  "mit_learn_topics": [],
+  "course_description": "This course covers design and implementation of secure computer systems. The lectures cover attacks that compromise security as well as techniques for achieving security, based on recent research papers. Topics include operating system security, privilege separation, capabilities, language-based security, cryptographic network protocols, trusted hardware, and security in web applications and mobile phones. The labs involve implementing and compromising a web application that sandboxes arbitrary code, supporting TLS certificates, and adding two-factor authentication.\n\nThe course materials, which can be accessed via the external link to the left, are available for reuse under a Creative Commons [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/us/) license.",
+  "department_numbers": [
+    "6"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "6.5660",
+  "hide_download_original": true,
+  "learning_resource_types": [],
+  "site_uid": "5bcc3de1-0cfa-450b-bb31-fc21070b4d5a",
+  "site_short_id": "6.5660-spring-2025",
+  "site_url_path": "courses/6-5660-computer-systems-security-spring-2024"
+}
